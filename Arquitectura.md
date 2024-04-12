@@ -1,8 +1,8 @@
 ## Modelo de componentes 
 
-![Modelo de componentes Drones-2](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/142345624/b55631a6-8761-42e8-9114-a02084cffde4)
+![Modelo de componentes Drones-2](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/142345624/4bc222ea-2916-4e28-a32f-4994140068bd)
 
 
 ## Modelo de despliegue
 
-![Modelo de despliegue Drones](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/142345624/7dcda014-39ef-413d-ba4c-24e5a1778a0f)
+![Modelo de despliegue Drones](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/142345624/0bf5162b-26cc-41f5-9603-2c53b166950f)
