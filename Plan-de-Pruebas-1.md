@@ -113,19 +113,40 @@ Finalmente, en la prueba de concurrencia, se espera que los tiempos de respuesta
 
 # Escenarios de Prueba
 
-## Escenario 1
+## Escenario 1: cargue de video exitoso
 
 ### Descripción del escenario
 
+Este escenario de prueba verifica que las personas registradas puedan cargar videos en la aplicación y estos se editen de manera exitosa y sean publicados.
+
 ### Pasos de prueba
+
+1. Abrir el navegador web e ir a la URL de la aplicación.
+2. Ingresar tus datos de inicio de sesión.
+3. Ir a la opción de subir video y rellenar el formulario correspondiente.
+4. Dar clic en el botón de subir.
+
 
 ### Datos de entrada
 
+* Video
+* Descripción y demás valores del video (texto)
+
 ### Resultados esperados
 
-### Prioridad
+* El sistema debe dar un aviso de que el video se está procesando sin que el tiempo de respuesta supere los 3 segundos.
+* El video, luego de que se termine de procesar en segundo plano, debe cambiar de estado a procesado.
+* Antes de ser procesado el estado del video debe ser de subido o indicar que el video se está procesando.
+* El video debe quedar editado de la forma esperada y se debe poder dejar ver.
+
+### Prioridad y Criticidad
+
+Prioridad: Alta
+Criticidad: Crítica
 
 ### ¿Escenario de prueba positivo o negativo?
+
+Es un escenario de prueba positivo.
 
 ## Escenario 2
 
