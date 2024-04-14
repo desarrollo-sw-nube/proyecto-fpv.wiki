@@ -111,7 +111,7 @@ En cuanto a la prueba de escalabilidad, como no se han implementado estrategias 
 ### Pruebas de Concurrencia
 Finalmente, en la prueba de concurrencia, se espera que los tiempos de respuesta de las operaciones críticas, como la autenticación de usuarios, no excedan los 2 segundos bajo cargas de concurrencia máxima. Este criterio se comparará con los tiempos de respuesta en segundos para la autenticación de usuarios bajo condiciones normales de carga.
 
+# Escenarios de Prueba
 # Configuracion del sistema
 # Herramientas para la prueba
-# Pruebas Cláve
 # Riesgos
