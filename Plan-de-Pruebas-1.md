@@ -228,10 +228,10 @@ Es un escenario de prueba positivo.
 * Errores en la Aplicación: Fallos funcionales en la aplicación, como botones que no responden, problemas de autenticación o errores de validación de datos, podrían afectar la experiencia del usuario.
 * Inconsistencia en los Datos: Problemas con la integridad de los datos, como la duplicación de votos o la pérdida de datos de usuario, podrían comprometer la fiabilidad de la aplicación.
 
-### Riesgos de Recursos:
+### Riesgos de Recursos:
 * Limitaciones de Hardware: Recursos insuficientes, como capacidad de procesamiento, memoria o ancho de banda, podrían afectar la capacidad de realizar pruebas de carga y rendimiento efectivas.
 * Disponibilidad de Personal: La disponibilidad limitada de personal de prueba podría retrasar la ejecución de las pruebas o afectar la calidad de las mismas.
 
-### Riesgos de Procesos:
+### Riesgos de Procesos:
 * Cambios en los Requisitos: Cambios de último minuto en los requisitos de la aplicación podrían requerir ajustes en los escenarios de prueba o en la planificación de las pruebas.
 * Comunicación Deficiente: La falta de comunicación entre los miembros del equipo de desarrollo y el equipo de pruebas podría resultar en malentendidos o en la falta de alineación en los objetivos de prueba.
