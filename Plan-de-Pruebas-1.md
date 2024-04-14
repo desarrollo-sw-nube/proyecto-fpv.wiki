@@ -72,10 +72,48 @@ A continuación se enumerarán los objetivos del plan de cargas. La enumeración
 * **Método de Evaluación:** Se utilizarán herramientas de monitoreo para registrar el uso de recursos del servidor y identificar posibles cuellos de botella.
 
 # Tipos de pruebas a realizar
+
+### Pruebas de Capacidad:
+
+**Objetivo:** Determinar el número máximo de usuarios o transacciones concurrentes que la plataforma puede manejar sin degradación del rendimiento.
+
+**Descripción:** Se simularán diferentes cargas de usuarios para identificar el punto en el cual la plataforma alcanza su capacidad máxima y comienza a mostrar signos de saturación.
+
+### Pruebas de Estrés:
+
+**Objetivo:** Determinar la capacidad del sistema para manejar una carga máxima que excede los límites previstos, evaluando la disponibilidad no solo en el procesamiento, sino también en otros componentes como la red.
+
+**Descripción:** Se aplicará una carga extrema sobre la plataforma para evaluar su resistencia y capacidad para mantener la disponibilidad y el rendimiento en condiciones extremas.
+
+### Prueba de Escalabilidad:
+
+**Objetivo:** Evaluar la capacidad del sistema para escalar y adaptarse a requerimientos futuros, especialmente relacionados con el crecimiento del servicio.
+
+**Descripción:** Se realizarán pruebas para determinar cómo la plataforma responde al incremento en el número de usuarios y la carga de trabajo, asegurando que pueda escalar de manera efectiva sin comprometer el rendimiento.
+
+### Prueba de Concurrencia:
+
+**Objetivo:** Evaluar el impacto de la concurrencia en operaciones o componentes específicos del sistema.
+
+**Descripción:** Se realizarán pruebas para determinar cómo la plataforma responde cuando múltiples usuarios intentan acceder simultáneamente a funciones críticas, como la autenticación de usuarios, identificando posibles cuellos de botella y áreas de mejora.
+
 # Criterios de aceptacion
+
+### Pruebas de Capacidad
+Con el objetivo general de asegurar el rendimiento y la capacidad óptimos de la plataforma del FPV Enthusiast Tour - IDRL. En las pruebas de capacidad, se espera que la plataforma pueda manejar al menos 1000 usuarios concurrentes durante una hora sin que los tiempos de respuesta superen los 3 segundos en el 95% de las solicitudes. Este valor se compara con la línea base actual de la capacidad máxima de 500 usuarios concurrentes con tiempos de respuesta promedio de 2 segundos.
+
+### Pruebas de Estrés
+En las pruebas de estrés, se exige que la plataforma mantenga una disponibilidad del 99.9% incluso cuando se somete a una carga que duplica el tráfico normal durante un período de 2 horas.
+
+### Pruebas de Escalabilidad
+En cuanto a la prueba de escalabilidad, como no se han implementado estrategias de escalado, el objetivo de las pruebas será determinar si la plataforma puede manejar la carga actual sin degradación del rendimiento.
+
+### Pruebas de Concurrencia
+Finalmente, en la prueba de concurrencia, se espera que los tiempos de respuesta de las operaciones críticas, como la autenticación de usuarios, no excedan los 2 segundos bajo cargas de concurrencia máxima. Este criterio se comparará con los tiempos de respuesta en segundos para la autenticación de usuarios bajo condiciones normales de carga.
+
 # Datos de prueba
 # Iteraciones
 # Configuracion del sistema
 # Herramientas para la prueba
-# Metricas
+# Métricas
 # Riesgos
