@@ -192,11 +192,19 @@ Es un escenario de prueba positivo.
 * Base de datos: servidor Postgresql en la dirección __, puerto __
 * Credenciales de inicio de sesión para usuarios de prueba: usuario __, contraseña __
 
+### Configuración de pruebas
+
+* Parámetros de prueba en Jmeter
+*> Número de hilos de usuario: 1000 para el escenario de carga máxima, escalado gradualmente para el escenario de rendimiento.
+*> Tiempo de rampa: 300 segundos para el escenario de carga máxima, escalado gradualmente para el escenario de rendimiento.
+*> Duración de la prueba: 1 hora para cada escenario.
+
+# Herramientas para la prueba
+
 ### Herramientas y recursos
 
 * Herramienta de prueba de carga y rendimiento: Apache JMeter
 * Recursos de hardware: Servidor de prueba con al menos 8 GB de RAM y 4 núcleos de CPU
 * Herramientas de monitoreo de rendimiento de aplicaciones (APM): New Relic para supervisar métricas de rendimiento en tiempo real
 
-# Herramientas para la prueba
 # Riesgos
