@@ -148,19 +148,40 @@ Criticidad: Crítica
 
 Es un escenario de prueba positivo.
 
-## Escenario 2
+## Escenario 2: votación exitosa de un video
 
 ### Descripción del escenario
 
+Este escenario de prueba verifica que los usuarios puedan votar por un video específico que ha sido subido por otro usuario al sistema.
+
 ### Pasos de prueba
+
+1. Iniciar sesión en la aplicación con tu usuario registrado previamente.
+2. Navegar hasta visualizar el video por el cual se quiere votar.
+3. Localizar el sistema de votación (un botón por el cual se pueda votar el video en cuestión).
+4. Dar clic en la opción de votar deseada.
+5. Verificar que el voto se haya guardado (debe salir que el video ya ha sido votado por el usuario o el contador de votos se ese video debió aumentar en 1).
 
 ### Datos de entrada
 
+* Video por el cual se desea votar.
+
 ### Resultados esperados
 
-### Prioridad
+* Después de seleccionar la opción de voto, el sistema debería actualizar la interfaz de usuario para reflejar el voto del usuario.
+* Se debería mostrar un mensaje de confirmación indicando que el voto se ha registrado correctamente.
+* El recuento de votos del video debería actualizarse para reflejar el nuevo voto.
+* Se debe guardar para ese usuario que el video en cuestión ya fue votado.
+* No debería dejar votar dos veces por el mismo video para un mismo usuario votante.
+
+### Prioridad y criticidad
+
+Prioridad: alta
+Criticidad: media
 
 ### ¿Escenario de prueba positivo o negativo?
+
+Es un escenario de prueba positivo.
 
 # Configuracion del sistema
 # Herramientas para la prueba
