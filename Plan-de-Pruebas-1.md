@@ -183,6 +183,14 @@ Criticidad: media
 
 Es un escenario de prueba positivo.
 
-# Configuracion del sistema
+# Configuración del sistema
+
+### Entorno de pruebas
+
+* Url de la aplicación: __
+* Servidor de la aplicación: Dirección IP __, puerto __
+* Base de datos: servidor Postgresql en la dirección __, puerto __
+* Credenciales de inicio de sesión para usuarios de prueba: usuario __, contraseña __
+
 # Herramientas para la prueba
 # Riesgos
