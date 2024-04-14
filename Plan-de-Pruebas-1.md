@@ -195,9 +195,9 @@ Es un escenario de prueba positivo.
 ### Configuración de pruebas
 
 * Parámetros de prueba en Jmeter
-*> Número de hilos de usuario: 1000 para el escenario de carga máxima, escalado gradualmente para el escenario de rendimiento.
-*> Tiempo de rampa: 300 segundos para el escenario de carga máxima, escalado gradualmente para el escenario de rendimiento.
-*> Duración de la prueba: 1 hora para cada escenario.
+> Número de hilos de usuario: 1000 para el escenario de carga máxima, escalado gradualmente para el escenario de rendimiento.
+> Tiempo de rampa: 300 segundos para el escenario de carga máxima, escalado gradualmente para el escenario de rendimiento.
+> Duración de la prueba: 1 hora para cada escenario.
 
 # Herramientas para la prueba
 
