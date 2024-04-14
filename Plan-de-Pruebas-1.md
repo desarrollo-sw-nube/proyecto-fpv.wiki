@@ -194,10 +194,21 @@ Es un escenario de prueba positivo.
 
 ### Configuración de pruebas
 
+#### Escenarios de prueba
+
+* Escenario 1: Prueba de carga máxima - Simular 1000 usuarios concurrentes subiendo videos al mismo tiempo.
+* Escenario 2: Prueba de rendimiento - Medir el tiempo de respuesta promedio de la aplicación mientras se aumenta gradualmente la carga de usuarios.
+
 #### Parámetros de prueba en Jmeter
+
 * Número de hilos de usuario: 1000 para el escenario de carga máxima, escalado gradualmente para el escenario de rendimiento.
 * Tiempo de rampa: 300 segundos para el escenario de carga máxima, escalado gradualmente para el escenario de rendimiento.
 * Duración de la prueba: 1 hora para cada escenario.
+
+#### Criterios de aceptación
+
+* Tiempo de respuesta promedio por debajo de 2 segundos para todas las transacciones.
+* Tasa de error por debajo del 1% durante la prueba de carga máxima.
 
 # Herramientas para la prueba
 
