@@ -10,6 +10,7 @@ En este plan, se incluyen los siguientes elementos:
 * **Infraestructura y Recursos:** Especifica los recursos de hardware, software y red necesarios para llevar a cabo las pruebas de capacidad de manera efectiva.
 
 Entregables:
+* [Video Sustentación](https://youtu.be/LF08I7jARFU)
 * [Diagramas de la aplicación implementada](https://github.com/desarrollo-sw-nube/proyecto-fpv/wiki/Arquitectura)
 * [E1-Plan de Análisis de Capacidad](https://github.com/desarrollo-sw-nube/proyecto-fpv/wiki/E1%E2%80%90Plan-de-An%C3%A1lisis-de-Capacidad)
 * [Pruebas realizadas con Postman (WorkSpace)](https://www.postman.com/sw-nube-uniandes/workspace/fpv-idrl/collection/26687890-2f46d889-71d5-4184-91d4-c7ffc75bb086)
