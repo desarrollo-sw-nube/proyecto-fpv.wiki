@@ -9,7 +9,8 @@ En este plan, se incluyen los siguientes elementos:
 * **Criterios de Aceptación:** Establece los criterios que se utilizarán para evaluar el rendimiento y la capacidad de la aplicación, definiendo los umbrales de rendimiento aceptables.
 * **Infraestructura y Recursos:** Especifica los recursos de hardware, software y red necesarios para llevar a cabo las pruebas de capacidad de manera efectiva.
 
-[Diagramas de la aplicación implementada]()
-[E1-Plan de Análisis de Capacidad](https://github.com/desarrollo-sw-nube/proyecto-fpv/wiki/E1%E2%80%90Plan-de-An%C3%A1lisis-de-Capacidad)
-[Pruebas realizadas con Postman (WorkSpace)]()
-[Pruebas realizadas con Postman (Por si no sirve el WorkSpace)] ()
+Entregables:
+* [Diagramas de la aplicación implementada](https://github.com/desarrollo-sw-nube/proyecto-fpv/wiki/Arquitectura)
+* [E1-Plan de Análisis de Capacidad](https://github.com/desarrollo-sw-nube/proyecto-fpv/wiki/E1%E2%80%90Plan-de-An%C3%A1lisis-de-Capacidad)
+* [Pruebas realizadas con Postman (WorkSpace)]()
+* [Pruebas realizadas con Postman (Por si no sirve el WorkSpace)] ()
