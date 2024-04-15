@@ -1,4 +1,15 @@
-Welcome to the proyecto-fpv wiki!
+# Grupo 13, Desarrollo de Software en la nube
+## Entrega 1
+El entregable "Plan de Análisis de Capacidad" es una parte crucial en el proceso de evaluación y mejora de una aplicación. Este documento detalla la estrategia y metodología que se utilizará para evaluar la capacidad de la aplicación en términos de rendimiento, escalabilidad y eficiencia. Su objetivo principal es garantizar que la aplicación pueda manejar cargas de trabajo esperadas sin comprometer su funcionalidad ni su experiencia de usuario.
 
-Entrega 1
-* [E1-Plan de Análisis de Capacidad](https://github.com/desarrollo-sw-nube/proyecto-fpv/wiki/E1%E2%80%90Plan-de-An%C3%A1lisis-de-Capacidad)
+En este plan, se incluyen los siguientes elementos:
+* **Objetivos y Alcance:** Define claramente los objetivos del análisis de capacidad y los límites del alcance de las pruebas que se realizarán.
+*** Metodología de Pruebas:** Describe los métodos y enfoques que se utilizarán para realizar las pruebas de capacidad, incluyendo las herramientas y tecnologías necesarias.
+* **Escenarios de Prueba:** Identifica y describe los escenarios de uso realistas que se simularán durante las pruebas, teniendo en cuenta diferentes condiciones de carga y situaciones extremas.
+* **Criterios de Aceptación:** Establece los criterios que se utilizarán para evaluar el rendimiento y la capacidad de la aplicación, definiendo los umbrales de rendimiento aceptables.
+* **Infraestructura y Recursos:** Especifica los recursos de hardware, software y red necesarios para llevar a cabo las pruebas de capacidad de manera efectiva.
+
+[Diagramas de la aplicación implementada]()
+[E1-Plan de Análisis de Capacidad](https://github.com/desarrollo-sw-nube/proyecto-fpv/wiki/E1%E2%80%90Plan-de-An%C3%A1lisis-de-Capacidad)
+[Pruebas realizadas con Postman (WorkSpace)]()
+[Pruebas realizadas con Postman (Por si no sirve el WorkSpace)] ()
