@@ -4,7 +4,7 @@ El entregable "Plan de Análisis de Capacidad" es una parte crucial en el proces
 
 En este plan, se incluyen los siguientes elementos:
 * **Objetivos y Alcance:** Define claramente los objetivos del análisis de capacidad y los límites del alcance de las pruebas que se realizarán.
-*** Metodología de Pruebas:** Describe los métodos y enfoques que se utilizarán para realizar las pruebas de capacidad, incluyendo las herramientas y tecnologías necesarias.
+* **Metodología de Pruebas:** Describe los métodos y enfoques que se utilizarán para realizar las pruebas de capacidad, incluyendo las herramientas y tecnologías necesarias.
 * **Escenarios de Prueba:** Identifica y describe los escenarios de uso realistas que se simularán durante las pruebas, teniendo en cuenta diferentes condiciones de carga y situaciones extremas.
 * **Criterios de Aceptación:** Establece los criterios que se utilizarán para evaluar el rendimiento y la capacidad de la aplicación, definiendo los umbrales de rendimiento aceptables.
 * **Infraestructura y Recursos:** Especifica los recursos de hardware, software y red necesarios para llevar a cabo las pruebas de capacidad de manera efectiva.
