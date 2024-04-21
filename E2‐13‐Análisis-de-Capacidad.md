@@ -216,7 +216,7 @@ Es un escenario de prueba positivo.
 
 * Herramienta de prueba de carga y rendimiento: Apache JMeter
 * Recursos de hardware: Servidor de prueba con al menos 8 GB de RAM y 4 núcleos de CPU
-* Herramientas de monitoreo de rendimiento de aplicaciones (APM): Flask Monitoring-Dashboard para supervisar métricas de rendimiento en tiempo real
+* Herramientas de monitoreo de rendimiento de aplicaciones (APM): Flask Monitoring-Dashboard y OPS Agents de google cloud para supervisar métricas de rendimiento en tiempo real
 
 # Riesgos
 
