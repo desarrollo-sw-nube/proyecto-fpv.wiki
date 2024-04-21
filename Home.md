@@ -15,3 +15,10 @@ Entregables:
 * [E1-Plan de Análisis de Capacidad](https://github.com/desarrollo-sw-nube/proyecto-fpv/wiki/E1%E2%80%90Plan-de-An%C3%A1lisis-de-Capacidad)
 * [Pruebas realizadas con Postman (WorkSpace)](https://www.postman.com/sw-nube-uniandes/workspace/fpv-idrl/collection/26687890-2f46d889-71d5-4184-91d4-c7ffc75bb086)
 * [Pruebas realizadas con Postman (Por si no sirve el WorkSpace)](https://github.com/desarrollo-sw-nube/proyecto-fpv/blob/develop/API%20DOCUMENTATION%20-%20FPV%20IDRL.postman_collection.json)
+
+## Entrega 2
+
+Entregables:
+* [Video sustentación]()
+* [Arquitectura de la solución]()
+* [E2-13-Análisis de capacidad]()
