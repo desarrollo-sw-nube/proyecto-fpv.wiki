@@ -235,3 +235,6 @@ Es un escenario de prueba positivo.
 ### Riesgos de Procesos:
 * Cambios en los Requisitos: Cambios de último minuto en los requisitos de la aplicación podrían requerir ajustes en los escenarios de prueba o en la planificación de las pruebas.
 * Comunicación Deficiente: La falta de comunicación entre los miembros del equipo de desarrollo y el equipo de pruebas podría resultar en malentendidos o en la falta de alineación en los objetivos de prueba.
+
+# Ejecucion de pruebas
+## Resultados
