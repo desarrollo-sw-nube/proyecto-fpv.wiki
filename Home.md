@@ -21,4 +21,4 @@ Entregables:
 Entregables:
 * [Video sustentación](https://youtu.be/R4vS21NvBDs)
 * [Arquitectura de la solución](Arquitectura-entrega-2)
-* [E2-13-Análisis de capacidad](E2%E2%80%9013%E2%80%90Análisis-de-Capacidad)
+* [E2-13-Análisis de capacidad](https://github.com/desarrollo-sw-nube/proyecto-fpv/wiki/E2%E2%80%9013%E2%80%90An%C3%A1lisis-de-Capacidad)
