@@ -17,6 +17,7 @@ Entregables:
 * [Pruebas realizadas con Postman (Por si no sirve el WorkSpace)](https://github.com/desarrollo-sw-nube/proyecto-fpv/blob/develop/API%20DOCUMENTATION%20-%20FPV%20IDRL.postman_collection.json)
 
 ## Entrega 2
+En esta entrega se busca la migración de una aplicación web a la nube pública, específicamente en Google Cloud Platform (GCP), tiene como objetivos principales comprender el despliegue de aplicaciones web en servidores virtuales, configurar instancias de máquinas virtuales utilizando Compute Engine de GCP, establecer roles de procesamiento como Web Server, Worker y File Server, y utilizar servicios de base de datos auto-administrados como Cloud SQL de GCP. Este proceso busca garantizar una transición exitosa y eficiente hacia la infraestructura de la nube pública, optimizando el rendimiento y la escalabilidad de la aplicación.
 
 Entregables:
 * [Video sustentación](https://youtu.be/R4vS21NvBDs)
