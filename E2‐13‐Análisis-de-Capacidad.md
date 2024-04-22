@@ -265,15 +265,18 @@ Escenario 1:
 Escenario 2:
 ![image](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/78159223/d4b195fc-013c-4315-9332-04ce13b93849)
 
-
 ### Iteracion 4
 
 Escenario 1:
+![image](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/78159223/0ecf6864-778a-4ba7-873e-a7fb2cf0c979)
 
 Escenario 2:
+![image](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/78159223/1638ea95-14f7-49bc-910c-68434df0c9e9)
 
 ### Iteracion 5
 
 Escenario 1:
+![image](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/78159223/290663e8-cac1-45de-bccb-a75aae4f82dc)
 
 Escenario 2:
+![image](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/78159223/9f6738f3-9162-4c9a-88f5-e886d424655e)
