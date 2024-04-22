@@ -20,5 +20,5 @@ Entregables:
 
 Entregables:
 * [Video sustentación]()
-* [Arquitectura de la solución]()
+* [Arquitectura de la solución](Arquitectura-entrega-2)
 * [E2-13-Análisis de capacidad]()
