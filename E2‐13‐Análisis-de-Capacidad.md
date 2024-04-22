@@ -238,3 +238,42 @@ Es un escenario de prueba positivo.
 
 # Ejecucion de pruebas
 ## Resultados
+### Iteracion 1
+
+Escenario 1:
+
+![image](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/78159223/28a7b1d6-6ed0-4188-aa05-d681266492c8)
+
+Escenario 2:
+![image](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/78159223/9208e171-5bc5-4e77-9ed4-b3982cf92469)
+
+
+### Iteracion 2
+
+Escenario 1:
+![image](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/78159223/4ee56030-b4dc-4e71-a371-e137813143db)
+
+Escenario 2:
+![image](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/78159223/1534c754-dd80-4ecf-8085-37e4f55aeba3)
+
+
+### Iteracion 3
+
+Escenario 1:
+![image](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/78159223/ffb3d75e-0b16-44c4-9836-ee1c33443a31)
+
+Escenario 2:
+![image](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/78159223/d4b195fc-013c-4315-9332-04ce13b93849)
+
+
+### Iteracion 4
+
+Escenario 1:
+
+Escenario 2:
+
+### Iteracion 5
+
+Escenario 1:
+
+Escenario 2:
