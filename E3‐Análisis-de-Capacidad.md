@@ -196,8 +196,8 @@ Es un escenario de prueba positivo.
 
 #### Escenarios de prueba
 
-* Escenario 1: Prueba de carga máxima - Simular 1000 usuarios concurrentes subiendo videos al mismo tiempo.
-* Escenario 2: Prueba de rendimiento - Medir el tiempo de respuesta promedio de la aplicación mientras se aumenta gradualmente la carga de usuarios.
+* Escenario 1: Prueba de carga máxima - La simulación comenzará con al menos 1000 usuarios concurrentes subiendo videos simultáneamente. Luego, de manera gradual, se reducirá el número de usuarios que consumen el servicio. Este enfoque permitirá identificar el punto de inflexión o cuello de botella del servicio. Al determinar la capacidad máxima de procesamiento, se podrá ajustar de manera óptima la infraestructura para garantizar un rendimiento eficiente y escalable ante cargas de trabajo variables.
+* Escenario 2: Prueba de rendimiento - Se realizará una evaluación exhaustiva del tiempo de respuesta promedio de la aplicación a medida que se incrementa gradualmente la carga de usuarios. Este enfoque nos permitirá comprender cómo responde la aplicación en términos de velocidad y capacidad de respuesta bajo diferentes niveles de demanda
 
 #### Parámetros de prueba en Jmeter
 
