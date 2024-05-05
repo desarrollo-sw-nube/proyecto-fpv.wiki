@@ -21,7 +21,7 @@ En esta entrega se busca la migración de una aplicación web a la nube pública
 
 Entregables:
 * [Video sustentación](https://youtu.be/R4vS21NvBDs)
-* [E2-13-Arquitectura de la aplicacion](Arquitectura-entrega-2)
+* [E2-13-Arquitectura de la aplicacion](https://github.com/desarrollo-sw-nube/proyecto-fpv/wiki/E2%E2%80%9013%E2%80%90Arquitectura-de-la-aplicacion)
 * [E2-13-Análisis de capacidad](https://github.com/desarrollo-sw-nube/proyecto-fpv/wiki/E2%E2%80%9013%E2%80%90An%C3%A1lisis-de-Capacidad)
 
 ## Entrega 3
@@ -29,5 +29,5 @@ El objetivo de la entrega 3 del proyecto es abordar la escalabilidad en la capa 
 
 Entregables:
 * [Video sustentación]()
-* [E3-13-Arquitectura de la aplicacion](Arquitectura-entrega-3)
-* [E3-13-Análisis de capacidad]()
+* [E3-Arquitectura de la aplicacion](https://github.com/desarrollo-sw-nube/proyecto-fpv/wiki/E3%E2%80%90Arquitectura-de-la-aplicaci%C3%B3n)
+* [E3-Análisis de capacidad](https://github.com/desarrollo-sw-nube/proyecto-fpv/wiki/E3%E2%80%90An%C3%A1lisis-de-Capacidad)
