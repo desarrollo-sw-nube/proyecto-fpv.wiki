@@ -187,9 +187,9 @@ Es un escenario de prueba positivo.
 
 ### Entorno de pruebas
 
-* Url de la aplicación: __
+* Url de la aplicación: https://console.cloud.google.com/home/dashboard?project=desarrollo-sw-nube 
 * Servidor de la aplicación: Dirección IP __, puerto __
-* Base de datos: servidor Postgresql en la dirección __, puerto __
+* Base de datos: servidor Postgresql en la dirección 34.30.65.0
 * Credenciales de inicio de sesión para usuarios de prueba: usuario __, contraseña __
 
 ### Configuración de pruebas
