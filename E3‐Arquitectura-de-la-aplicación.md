@@ -61,7 +61,8 @@ Se seleccionaron instancias de cómputo con 2 vCPU, 2 GiB en RAM y 20 GiB en alm
 
 ## Modelo de componentes
 
-![Modelo de componentes]()
+![componentes](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/94814368/c753ed4d-b1c4-4252-b624-338d9c77c5c4)
+
 
 # Pruebas de estres
 
