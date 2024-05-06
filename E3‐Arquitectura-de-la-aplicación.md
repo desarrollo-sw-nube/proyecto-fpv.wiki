@@ -41,7 +41,7 @@ Se seleccionaron instancias de cómputo con 2 vCPU, 2 GiB en RAM y 20 GiB en alm
 ### Cloud Monitoring:
 * Se implementa Cloud Monitoring para supervisar el rendimiento y la salud de las instancias de Compute Engine, Cloud SQL, Cloud Storage, y otros servicios relevantes.
 ### Autoscaling:
-* Servicio para escalar la capa web de acuerdo con la demanda de usuarios.
+* Servicio para escalar la capa backend de acuerdo con la demanda de usuarios.
 * Se define e implementa una estrategia para que los servidores web escalen automáticamente según las condiciones de carga y demanda, utilizando servicios de monitoreo y autoscaling.
 ### Load Balancers:
 * Distribución de la carga entre los diferentes servidores web.
