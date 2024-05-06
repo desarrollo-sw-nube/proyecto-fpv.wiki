@@ -242,43 +242,39 @@ Es un escenario de prueba positivo.
 
 Escenario 1:
 
-![image]()
+![image](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/78159223/b0285777-4100-41d1-af65-a04774ac19fa)
 
 Escenario 2:
-![image]()
+![image](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/78159223/500b2774-4748-42c9-8892-d6d6bd54f8f9)
 
 ### Iteracion 2
 
 Escenario 1:
-
-![image]()
+![image](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/78159223/da9308a7-a2b5-4342-a87e-94b92e395e22)
 
 Escenario 2:
-![image]()
+![image](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/78159223/34561d05-b380-4bae-806e-53811fb090fa)
 
 ### Iteracion 3
 
 Escenario 1:
-
-![image]()
+![image](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/78159223/c24a23e6-4f33-4b40-86cd-f6d3d626f88e)
 
 Escenario 2:
-![image]()
+![image](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/78159223/8aaaa0d2-e801-4494-9717-e00530daf991)
 
 ### Iteracion 4
 
 Escenario 1:
-
-![image]()
+![image](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/78159223/e0cc4618-9598-48a7-b722-9b5a3d98232d)
 
 Escenario 2:
-![image]()
+![image](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/78159223/8b70d3d9-ebdd-463e-bee8-12dddddc5dd2)
 
 ### Iteracion 5
 
 Escenario 1:
-
-![image]()
+![image](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/78159223/683fe2a7-3812-445d-ba9e-6ece9fc3dac9)
 
 Escenario 2:
-![image]()
+![image](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/78159223/abce6516-2ea9-45a7-8f6a-66ae08d39ae0)
