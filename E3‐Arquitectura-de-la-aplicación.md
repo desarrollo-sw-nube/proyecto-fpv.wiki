@@ -1,4 +1,4 @@
-# Arquitectura de la aplicaion
+# Arquitectura de la aplicación
 
 Tras la entrega 3, nuestra aplicación ha experimentado una evolución significativa en su arquitectura para garantizar escalabilidad, disponibilidad y eficiencia en la gestión de recursos en la nube. A continuación, detallaremos los cambios realizados y las mejoras implementadas:
 
