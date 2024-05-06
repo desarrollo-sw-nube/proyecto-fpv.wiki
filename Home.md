@@ -28,6 +28,6 @@ Entregables:
 El objetivo de la entrega 3 del proyecto es abordar la escalabilidad en la capa web de una aplicación mediante el diseño e implementación de una aplicación web escalable en una nube pública. En primer lugar, buscamos comprender las consideraciones técnicas esenciales para escalar la capa web de una aplicación sobre la infraestructura de un proveedor de servicios de infraestructura como servicio (IaaS) público. Luego, tenemos como objetivo implementar políticas de autoscaling que permitan a los servidores web de la aplicación escalar automáticamente, utilizando servicios de monitoreo para respaldar esta funcionalidad. Además, planeamos integrar un balanceador de carga que distribuya eficientemente la carga entre los diferentes servidores web de la aplicación, asegurando así un rendimiento óptimo y una disponibilidad continua. También nos enfocaremos en configurar, implementar y utilizar un sistema de almacenamiento de objetos que cumpla con los requerimientos de una aplicación web escalable. Finalmente, llevaremos a cabo pruebas de estrés exhaustivas en los servidores web para evaluar y optimizar el rendimiento de la aplicación en condiciones de carga máxima.
 
 Entregables:
-* [Video sustentación]()
+* [Video sustentación](https://youtu.be/3mfXL-5XgD0)
 * [E3-Arquitectura de la aplicacion](https://github.com/desarrollo-sw-nube/proyecto-fpv/wiki/E3%E2%80%90Arquitectura-de-la-aplicaci%C3%B3n)
 * [E3-Análisis de capacidad](https://github.com/desarrollo-sw-nube/proyecto-fpv/wiki/E3%E2%80%90An%C3%A1lisis-de-Capacidad)
