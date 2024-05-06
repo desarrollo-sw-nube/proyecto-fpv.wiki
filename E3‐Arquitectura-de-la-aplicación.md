@@ -20,6 +20,38 @@ Tras la entrega 3, nuestra aplicación ha experimentado una evolución significa
 
 ## Arquitectura Refinada:
 
+Arquitectura Refinada después de la entrega 3:
+
+### Instancias de Compute Engine:
+
+* Ejecución del servidor web, worker y almacenamiento NFS.
+Se seleccionaron instancias de cómputo con 2 vCPU, 2 GiB en RAM y 20 GiB en almacenamiento para cumplir con los requisitos de rendimiento y capacidad de almacenamiento.
+* El servidor web manejará las solicitudes de los clientes y el procesamiento inicial de los videos.
+* El worker se encargará del procesamiento en lotes y la edición de videos.
+* La instancia de NFS proporcionará un almacenamiento compartido para la comunicación entre el servidor web y el worker.
+### Cloud SQL:
+* Almacenamiento de los datos de la aplicación en una base de datos relacional.
+* Se utiliza una base de datos de desarrollo (Development) para minimizar los costos y facilitar las pruebas iniciales.
+* Se migrará de una instancia de Compute Engine a Cloud SQL para las pruebas de estrés y producción, garantizando la escalabilidad y la gestión eficiente de datos.
+### Cloud Storage:
+* Almacenamiento de los videos originales y procesados.
+* Se configura un bucket en el servicio de almacenamiento de objetos para almacenar los videos de los usuarios.
+* Las aplicaciones web y worker se modifican para guardar los archivos cargados y editados en el bucket, utilizando cuentas de servicio para una conexión segura.
+### Cloud Monitoring:
+* Se implementa Cloud Monitoring para supervisar el rendimiento y la salud de las instancias de Compute Engine, Cloud SQL, Cloud Storage, y otros servicios relevantes.
+### Autoscaling:
+* Servicio para escalar la capa web de acuerdo con la demanda de usuarios.
+* Se define e implementa una estrategia para que los servidores web escalen automáticamente según las condiciones de carga y demanda, utilizando servicios de monitoreo y autoscaling.
+### Load Balancers:
+* Distribución de la carga entre los diferentes servidores web.
+* Se configura un balanceador de carga para distribuir eficientemente las solicitudes entrantes entre los servidores web, garantizando la disponibilidad y la escalabilidad horizontal de la aplicación.
+
+
+
+
+
+
+
 ## Modelo de despliegue
 
 ![Modelo de despliegue]()
