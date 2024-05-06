@@ -6,7 +6,7 @@ La nueva arquitectura consta de tres instancias en la nube, cada una alojando di
 
 * Instancia de Backend: Hospeda el API REST que maneja las solicitudes del cliente y realiza operaciones de procesamiento
 * Instancia de Worker-Broker: Hospeda la el procesamiento batch y la cola de tareas para editar los videos con los formatos deseados.
-* Instancia de NFS: Hospeda una carpeta donde se realizara el intercambio de los archivos entre el API y el proceso batch
+* Instancia de Cloud Storage: Servicio encargado de realizar el intercambio de los archivos entre el API y el proceso batch
 * Instancia de Base de Datos: Utiliza Cloud SQL para almacenar y gestionar los datos de la aplicación de manera eficiente y escalable.
 
 ## Modelo de despliegue
