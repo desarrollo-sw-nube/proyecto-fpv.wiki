@@ -47,24 +47,24 @@ Se seleccionaron instancias de cómputo con 2 vCPU, 2 GiB en RAM y 20 GiB en alm
 * Distribución de la carga entre los diferentes servidores web.
 * Se configura un balanceador de carga para distribuir eficientemente las solicitudes entrantes entre los servidores web, garantizando la disponibilidad y la escalabilidad horizontal de la aplicación.
 
-
-
-
-
-
-
 ## Modelo de despliegue
 
-
 ![ENTREGA3](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/94814368/5e51a8a1-3ec8-4e21-b083-86e69bec2534)
-
-
 
 ## Modelo de componentes
 
 ![componentes](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/94814368/c753ed4d-b1c4-4252-b624-338d9c77c5c4)
 
-
 # Pruebas de estres
+Realizamos pruebas exhaustivas de estrés para evaluar el rendimiento y la capacidad de escalamiento de nuestra nueva arquitectura. Estas pruebas incluyeron la simulación de cientos de usuarios concurrentes realizando la accion de subir archivos y consumir recursos del API REST.
+
+En esta entrega pudimos observar una mejoría con respecto a las fallas obtenidas durante la entrega pasada, en la que las peticiones al API tendían a fallar, sin embargo con la capa de escalamiento utilizando un balanceador de cargas nos permitió mejorar la cantidad de usuarios concurrentes que hacen peticiones al API, sin embargo observamos que el worker encargado de realizar los procesamientos de los videos llega a su capacidad máxima con alrededor de 280 usuarios concurrentes, por lo que esperamos poder mejorarlo a futuro.
 
 # Limitaciones del desarrollo actual
+A pesar de los beneficios de nuestra nueva arquitectura, reconocemos algunas limitaciones del desarrollo actual:
+
+Costo: El despliegue en la nube puede generar costos significativos, especialmente a medida que aumenta la escala de la aplicación en la que se añaden hasta 3 nuevas instancias para manejar los usuarios. 
+Complejidad de Configuración: La configuración y gestión de una infraestructura en la nube pueden ser más complejas que un entorno local basado en contenedores.
+Procesamiento de los videos: Al manejar una nueva capa de escalamiento, obtenemos aún problemas con la cantiad de procesos que se deben realizar por una única instancia de broker por lo que en el futuro se deberá implementar el escalamiento respectivo.
+
+De esta forma, podemos concluir que nuestra arquitectura a mejorado significativamente en terminos de usabilidad y accesibilidad. Sin embargo, debemos seguir evaluando y ajustando nuestra arquitectura para garantizar que pueda satisfacer las demandas de un creciente número de usuarios finales.
