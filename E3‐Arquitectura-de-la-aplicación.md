@@ -63,8 +63,10 @@ En esta entrega pudimos observar una mejoría con respecto a las fallas obtenida
 # Limitaciones del desarrollo actual
 A pesar de los beneficios de nuestra nueva arquitectura, reconocemos algunas limitaciones del desarrollo actual:
 
-Costo: El despliegue en la nube puede generar costos significativos, especialmente a medida que aumenta la escala de la aplicación en la que se añaden hasta 3 nuevas instancias para manejar los usuarios. 
+Costo: El despliegue en la nube puede generar costos significativos, especialmente a medida que aumenta la escala de la aplicación en la que se añaden hasta 3 nuevas instancias para manejar los usuarios.
+
 Complejidad de Configuración: La configuración y gestión de una infraestructura en la nube pueden ser más complejas que un entorno local basado en contenedores.
+
 Procesamiento de los videos: Al manejar una nueva capa de escalamiento, obtenemos aún problemas con la cantiad de procesos que se deben realizar por una única instancia de broker por lo que en el futuro se deberá implementar el escalamiento respectivo.
 
 De esta forma, podemos concluir que nuestra arquitectura a mejorado significativamente en terminos de usabilidad y accesibilidad. Sin embargo, debemos seguir evaluando y ajustando nuestra arquitectura para garantizar que pueda satisfacer las demandas de un creciente número de usuarios finales.
