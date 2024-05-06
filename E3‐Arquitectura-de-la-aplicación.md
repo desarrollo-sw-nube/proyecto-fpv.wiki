@@ -12,7 +12,7 @@ Tras la entrega 3, nuestra aplicación ha experimentado una evolución significa
 * Configuramos un balanceador de carga en GCP para distribuir el tráfico de manera uniforme entre las instancias de Compute Engine.
 * Implementamos autoscaling para permitir que nuestra infraestructura se adapte automáticamente a cambios en la carga de trabajo, escalando hacia arriba o hacia abajo el número de instancias según sea necesario.
 
-## #Almacenamiento Eficiente en Cloud Storage:
+### Almacenamiento Eficiente en Cloud Storage:
 
 * Utilizamos Cloud Storage para almacenar tanto los videos originales como los procesados, asegurando un almacenamiento escalable y duradero.
 * Configuramos un bucket en Cloud Storage para facilitar el intercambio de archivos entre los servicios de la aplicación, optimizando así la gestión de recursos y la velocidad de acceso a los datos.
