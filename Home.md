@@ -38,5 +38,5 @@ Teniendo en cuenta que durante la entrega 3 del proyecto se trabajo sobre la esc
 
 Entregables:
 * [Video sustentación]()
-* [E4-Arquitectura de la aplicacion]()
-* [E3-Análisis de capacidad]()
+* [E4-Arquitectura de la aplicacion](https://github.com/desarrollo-sw-nube/proyecto-fpv/wiki/E4%E2%80%90Arquitectura-de-la-aplicaci%C3%B3n)
+* [E3-Análisis de capacidad](https://github.com/desarrollo-sw-nube/proyecto-fpv/wiki/E4%E2%80%90An%C3%A1lisis-de-Capacidad)
