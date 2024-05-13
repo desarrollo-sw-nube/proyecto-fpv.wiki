@@ -49,7 +49,8 @@ Se seleccionaron instancias de cómputo con 2 vCPU, 2 GiB en RAM y 20 GiB en alm
 
 ## Modelo de despliegue
 
-![ENTREGA3](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/94814368/5e51a8a1-3ec8-4e21-b083-86e69bec2534)
+![cloud_entrega4-Página-3](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/94814368/ef99e150-648e-4e23-9781-5bc841602a1b)
+
 
 ## Modelo de componentes
 
