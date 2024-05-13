@@ -33,3 +33,5 @@ Entregables:
 * [E3-Análisis de capacidad](https://github.com/desarrollo-sw-nube/proyecto-fpv/wiki/E3%E2%80%90An%C3%A1lisis-de-Capacidad)
 
 ## Entrega 4
+
+Teniendo en cuenta que durante la entrega 3 del proyecto se trabajo sobre la escalabilidad en la capa web de la aplicacion, para la entrega en desarrollo se buscara comprender las consideraciones técnicas esenciales para escalar en esta ocasión la capa del worker, implementando politicas de autoscaling que permitiran a los servidores web y ademas worker de la aplicacion, escalar automatizamente, además de la utilizacion de servicios de monitoreo, asegurando asi el rendimiento óptimo y una disponibilidad continua. 
