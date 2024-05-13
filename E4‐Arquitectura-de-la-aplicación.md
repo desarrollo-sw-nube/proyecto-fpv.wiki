@@ -44,9 +44,11 @@ Se seleccionaron instancias de cómputo con 2 vCPU, 2 GiB en RAM y 20 GiB en alm
 ### Autoscaling:
 * Servicio para escalar la capa backend de acuerdo con la demanda de usuarios.
 * Se define e implementa una estrategia para que los servidores web escalen automáticamente según las condiciones de carga y demanda, utilizando servicios de monitoreo y autoscaling.
+* Para esta entrega se hizo uso del servicio de autoscaling para la capa del worker de tal manera que se lograra satisfacer una mayor demanda de edición de videos por parte de los usuarios.
 ### Load Balancers:
 * Distribución de la carga entre los diferentes servidores web.
 * Se configura un balanceador de carga para distribuir eficientemente las solicitudes entrantes entre los servidores web, garantizando la disponibilidad y la escalabilidad horizontal de la aplicación.
+* Se configura un balanciador de carga entre el broker y la capa worker que sera el encargado de la distribucion equitativa de la cola de mensajeria a las instancias de los worker .
 
 ## Modelo de despliegue
 
