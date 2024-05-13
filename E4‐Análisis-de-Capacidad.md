@@ -241,29 +241,52 @@ Es un escenario de prueba positivo.
 ### Iteracion 1
 
 Escenario 1:
+![image](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/78159223/50b381c5-7970-4527-ab2f-e55724de3e2f)
 
 Escenario 2:
+![image](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/78159223/359e9d2d-b1c6-441d-a73e-7c6022de1b40)
 
 ### Iteracion 2
 
 Escenario 1:
+![image](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/78159223/16d30fe4-e162-4ccb-8bb6-610f15b1a2e3)
 
 Escenario 2:
+![image](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/78159223/6343e8e8-db10-4153-97ad-6cec9977d7dd)
 
 ### Iteracion 3
 
 Escenario 1:
+![image](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/78159223/80e58bdf-2746-4290-8c1d-aa354b14d16d)
+![image](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/78159223/f840541e-549c-4b4e-b2e0-fe61ab6b59e0)
 
 Escenario 2:
+![image](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/78159223/1d9f08b9-645a-4c75-aacd-ce8eefed5ce9)
 
 ### Iteracion 4
 
 Escenario 1:
+![image](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/78159223/d727a852-93f9-436f-85c7-598e4e6b8c3e)
+![image](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/78159223/f701ba88-d233-4d98-a106-606f06629533)
 
 Escenario 2:
+![image](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/78159223/3c4bd068-162b-4a0a-8724-faf60d0a7d0c)
 
 ### Iteracion 5
 
 Escenario 1:
+![image](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/78159223/dc735ca9-accf-4667-9af7-4b3a5c416d17)
+![image](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/78159223/2ec76ca1-5393-4247-a817-4d01df1a539d)
 
 Escenario 2:
+![image](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/78159223/fd706a50-37b1-4c0c-8cf1-0308d9cf6555)
+
+### Escenario 1 análisis
+Las gráficas del escenario 1 muestran el desempeño de la aplicación al enfrentar 500 peticiones concurrentes para subir y editar videos. Se observa un resultado alentador, con una tasa alta de respuestas correctas a pesar del alto nivel de carga. Esto sugiere que la aplicación es capaz de manejar una carga significativa sin comprometer su capacidad para procesar y completar las solicitudes exitosamente.
+
+El éxito en la mayoría de las 500 peticiones concurrentes indica una respuesta eficiente del sistema incluso bajo condiciones de estrés. Este análisis refleja una robustez básica en la capacidad de la aplicación para manejar múltiples solicitudes simultáneas de subida y edición de videos.
+
+### Escenario 2 análisis
+Las gráficas del escenario 2 revela que el tiempo promedio de respuesta para las solicitudes de subida y edición de videos es aproximadamente de 7000 milisegundos cómo se observa en la variable de average. Este valor sugiere un tiempo de respuesta dentro de lo esperado.
+
+
