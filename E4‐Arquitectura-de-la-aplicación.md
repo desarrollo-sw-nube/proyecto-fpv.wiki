@@ -54,8 +54,9 @@ Se seleccionaron instancias de cómputo con 2 vCPU, 2 GiB en RAM y 20 GiB en alm
 
 
 ## Modelo de componentes
+![cloud_entrega4-Página-4](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/94814368/291a5c75-d22e-4d78-8f35-32151fe299ae)
 
-![componentes](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/94814368/c753ed4d-b1c4-4252-b624-338d9c77c5c4)
+
 
 # Pruebas de estres
 Realizamos pruebas exhaustivas de estrés para evaluar el rendimiento y la capacidad de escalamiento de nuestra nueva arquitectura. Estas pruebas incluyeron la simulación de cientos de usuarios concurrentes realizando la accion de subir archivos y consumir recursos del API REST.
