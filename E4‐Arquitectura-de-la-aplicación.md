@@ -11,6 +11,7 @@ Tras la entrega 3, nuestra aplicación ha experimentado una evolución significa
 
 * Configuramos un balanceador de carga en GCP para distribuir el tráfico de manera uniforme entre las instancias de Compute Engine.
 * Implementamos autoscaling para permitir que nuestra infraestructura se adapte automáticamente a cambios en la carga de trabajo, escalando hacia arriba o hacia abajo el número de instancias según sea necesario.
+* Para la entrega en especifico tras haber hecho uso del servicio de autoscaling para el backend de la aplicación, en esta oportunidad se usara el auto escalado para la capa del worker de tal manera que se espera que se pueda procesar un numero mayor de videos sin que el aplicativo falle.
 
 ### Almacenamiento Eficiente en Cloud Storage:
 
