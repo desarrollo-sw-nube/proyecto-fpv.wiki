@@ -58,7 +58,7 @@ Se seleccionaron instancias de cómputo con 2 vCPU, 2 GiB en RAM y 20 GiB en alm
 # Pruebas de estres
 Realizamos pruebas exhaustivas de estrés para evaluar el rendimiento y la capacidad de escalamiento de nuestra nueva arquitectura. Estas pruebas incluyeron la simulación de cientos de usuarios concurrentes realizando la accion de subir archivos y consumir recursos del API REST.
 
-En esta entrega pudimos observar una mejoría con respecto a las fallas obtenidas durante la entrega pasada, en la que las peticiones al API tendían a fallar, sin embargo con la capa de escalamiento utilizando un balanceador de cargas nos permitió mejorar la cantidad de usuarios concurrentes que hacen peticiones al API, sin embargo observamos que el worker encargado de realizar los procesamientos de los videos llega a su capacidad máxima con alrededor de 280 usuarios concurrentes, por lo que esperamos poder mejorarlo a futuro.
+En esta entrega pudimos observar una mejoría con respecto a las fallas obtenidas durante la entrega pasada, en la que las peticiones al worker tendían a fallar, sin embargo con la capa de escalamiento utilizando un balanceador de cargas nos permitió mejorar la cantidad de usuarios concurrentes que hacen peticiones de procesamiento al worker, de esta forma mejoramos la capacidad máxima de alrededor de 280 usuarios concurrentes a alrededor de 550 usuarios concurrentes.
 
 # Limitaciones del desarrollo actual
 A pesar de los beneficios de nuestra nueva arquitectura, reconocemos algunas limitaciones del desarrollo actual:
@@ -67,6 +67,6 @@ Costo: El despliegue en la nube puede generar costos significativos, especialmen
 
 Complejidad de Configuración: La configuración y gestión de una infraestructura en la nube pueden ser más complejas que un entorno local basado en contenedores.
 
-Procesamiento de los videos: Al manejar una nueva capa de escalamiento, obtenemos aún problemas con la cantiad de procesos que se deben realizar por una única instancia de broker por lo que en el futuro se deberá implementar el escalamiento respectivo.
+Procesamiento de los videos: Al manejar una nueva capa de escalamiento, obtenemos aún problemas con la cantiad de procesos debido a que aun no llegamos a la cantidad de usuarios concurrentes deseada
 
 De esta forma, podemos concluir que nuestra arquitectura a mejorado significativamente en terminos de usabilidad y accesibilidad. Sin embargo, debemos seguir evaluando y ajustando nuestra arquitectura para garantizar que pueda satisfacer las demandas de un creciente número de usuarios finales.
