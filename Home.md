@@ -47,21 +47,25 @@ Entregables:
 
 En esta entrega, migramos nuestra aplicación web a la plataforma como servicio (PaaS) de Google Cloud Run. El objetivo principal fue entender y aplicar las consideraciones técnicas necesarias para desplegar y escalar nuestra aplicación utilizando servicios gestionados por Google Cloud. A continuación, se detallan las actividades realizadas:
 
-Configuración y Despliegue de la Capa Web:
+1. Configuración y Despliegue de la Capa Web:
 
-Desplegamos la capa web de la aplicación en Google Cloud Run, aprovechando su capacidad para gestionar automáticamente la infraestructura subyacente y facilitar el escalado horizontal.
-Configuración y Despliegue de la Capa Worker:
+* Desplegamos la capa web de la aplicación en Google Cloud Run, aprovechando su capacidad para gestionar automáticamente la infraestructura subyacente y facilitar el escalado horizontal.
 
-Configuramos y desplegamos los workers en Google Cloud Run para procesar las tareas en segundo plano, asegurando que puedan manejar múltiples solicitudes de procesamiento.
-Implementación de Google Cloud SQL:
+2. Configuración y Despliegue de la Capa Worker:
 
-Migramos la base de datos a Google Cloud SQL, configurando la aplicación web y los workers para que interactúen con esta base de datos relacional, permitiendo un acceso eficiente y seguro a los datos.
-Utilización de Cloud Pub/Sub:
+* Configuramos y desplegamos los workers en Google Cloud Run para procesar las tareas en segundo plano, asegurando que puedan manejar múltiples solicitudes de procesamiento.
 
-Implementamos Google Cloud Pub/Sub como sistema de mensajería para coordinar la comunicación entre los servidores web y los workers, asegurando un paso de mensajes fiable y escalable.
-Configuración de Google Cloud Storage:
+3. Implementación de Google Cloud SQL:
 
-Configuramos Cloud Storage para almacenar los videos originales y procesados, garantizando un almacenamiento seguro y escalable para los archivos multimedia de la aplicación.
+* Migramos la base de datos a Google Cloud SQL, configurando la aplicación web y los workers para que interactúen con esta base de datos relacional, permitiendo un acceso eficiente y seguro a los datos.
+
+4. Utilización de Cloud Pub/Sub:
+
+* Implementamos Google Cloud Pub/Sub como sistema de mensajería para coordinar la comunicación entre los servidores web y los workers, asegurando un paso de mensajes fiable y escalable.
+
+5. Configuración de Google Cloud Storage:
+
+* Configuramos Cloud Storage para almacenar los videos originales y procesados, garantizando un almacenamiento seguro y escalable para los archivos multimedia de la aplicación.
 
 Entregables:
 * [Video sustentación]()
