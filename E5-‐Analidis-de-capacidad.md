@@ -214,7 +214,7 @@ Es un escenario de prueba positivo.
 
 #### Parámetros de prueba en Jmeter
 
-* Número de hilos de usuario: 1000 para el escenario de carga máxima, escalado gradualmente para el escenario de rendimiento.
+* Número de hilos de usuario: 700 para el escenario de carga máxima, escalado gradualmente para el escenario de rendimiento.
 * Tiempo de rampa: 300 segundos para el escenario de carga máxima, escalado gradualmente para el escenario de rendimiento.
 * Duración de la prueba: 1 hora para cada escenario.
 
@@ -254,7 +254,8 @@ Es un escenario de prueba positivo.
 ### Iteracion 1
 
 Escenario 1:
-![image](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/78159223/50b381c5-7970-4527-ab2f-e55724de3e2f)
+
+![WhatsApp Image 2024-05-26 at 11 22 18 PM](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/94814368/5cb21856-2595-4f29-ba10-3973a94f2e64)
 
 Escenario 2:
 ![image](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/78159223/359e9d2d-b1c6-441d-a73e-7c6022de1b40)
@@ -279,11 +280,12 @@ Escenario 2:
 ### Iteracion 4
 
 Escenario 1:
-![image](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/78159223/d727a852-93f9-436f-85c7-598e4e6b8c3e)
-![image](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/78159223/f701ba88-d233-4d98-a106-606f06629533)
+![WhatsApp Image 2024-05-26 at 11 22 46 PM](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/94814368/4bfebe17-3884-41a5-8b1e-0415060a4d38)
+
 
 Escenario 2:
-![image](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/78159223/3c4bd068-162b-4a0a-8724-faf60d0a7d0c)
+![image](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/94814368/586b9e80-b750-41c3-935f-9a5dfe332313)
+
 
 ### Iteracion 5
 
