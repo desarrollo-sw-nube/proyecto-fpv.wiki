@@ -68,6 +68,6 @@ En esta entrega, migramos nuestra aplicación web a la plataforma como servicio 
 * Configuramos Cloud Storage para almacenar los videos originales y procesados, garantizando un almacenamiento seguro y escalable para los archivos multimedia de la aplicación.
 
 Entregables:
-* [Video sustentación]()
+* [Video sustentación](https://youtu.be/Gf12RZj2CIY)
 * [E5-Arquitectura de la aplicacion](https://github.com/desarrollo-sw-nube/proyecto-fpv/wiki/E5-%E2%80%90-Arquitectura-de-la-aplicacion)
 * [E5-Análisis de capacidad](https://github.com/desarrollo-sw-nube/proyecto-fpv/wiki/E5-%E2%80%90Analidis-de-capacidad)
