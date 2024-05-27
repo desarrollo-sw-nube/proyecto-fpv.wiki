@@ -1,9 +1,21 @@
 # Descripcion general
-La evaluación de la plataforma web del FPV Enthusiast Tour - IDRL se centrará en tres áreas principales: funcionalidad, escalabilidad y rendimiento. Estos aspectos son críticos para garantizar que la plataforma no solo funcione correctamente, sino que también pueda crecer para satisfacer las demandas de un mayor número de usuarios sin comprometer su rendimiento.
+En la Entrega 5, el proyecto "FPV Enthusiast Tour - IDRL" se centró en el despliegue de la plataforma web en Google Cloud Run, una plataforma como servicio (PaaS). Este cambio estratégico buscó aprovechar las capacidades de escalabilidad automática y gestión de infraestructura proporcionadas por Google Cloud. Las actividades clave realizadas fueron:
 
-### Funcionalidad:
-Las pruebas de funcionalidad se enfocarán en verificar que todas las funciones de la plataforma estén operativas y cumplan con los requisitos establecidos por la IDRL. Esto incluye la carga de videos por parte de los pilotos aficionados, la votación del público y el proceso de clasificación de los mejores videos. Al probar estas funcionalidades, se busca garantizar una experiencia de usuario fluida y satisfactoria para todos los involucrados en el proceso de clasificación.
+Configuración y Despliegue en Google Cloud Run:
 
+Migración de la capa web y los workers de la aplicación a Google Cloud Run, asegurando una configuración adecuada para el manejo eficiente de solicitudes y tareas en segundo plano.
+Integración con Google Cloud SQL:
+
+Implementación de Google Cloud SQL como la base de datos principal, configurando la conexión segura y eficiente desde la aplicación desplegada en Cloud Run.
+Utilización de Google Cloud Pub/Sub:
+
+Implementación de Google Cloud Pub/Sub para la comunicación entre la capa web y los workers, permitiendo un flujo de mensajes robusto y escalable.
+Almacenamiento en Google Cloud Storage:
+
+Configuración de Google Cloud Storage para el almacenamiento de videos, asegurando un acceso rápido y seguro a los archivos multimedia.
+Pruebas de Carga y Rendimiento:
+
+Realización de pruebas de carga y rendimiento para evaluar la capacidad de la plataforma en términos de manejo de usuarios concurrentes y tiempos de respuesta bajo diferentes condiciones de carga.
 ### Escalabilidad:
 La capacidad de la plataforma para escalar y adaptarse a un mayor volumen de usuarios y funcionalidades es fundamental para su éxito a largo plazo. Por lo tanto, se realizarán pruebas para evaluar cómo la plataforma responde a cargas de usuarios crecientes. Esto implica simular un aumento progresivo en el número de usuarios que cargan videos y votan, con el objetivo de identificar posibles cuellos de botella y asegurar que la plataforma pueda manejar de manera efectiva un mayor tráfico sin degradación del rendimiento.
 
