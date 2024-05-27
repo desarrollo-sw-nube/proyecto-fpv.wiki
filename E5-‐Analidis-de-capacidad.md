@@ -202,8 +202,7 @@ Es un escenario de prueba positivo.
 ### Entorno de pruebas
 
 * Url de la aplicación: https://app-docker-me4liujahq-ue.a.run.app/
-* Servidor de la aplicación: [Dirección IP __, puerto __](https://app-docker-me4liujahq-ue.a.run.app/)
-* Base de datos: servidor Postgresql en la dirección 34.30.65.0
+* Servidor de la aplicación: https://app-docker-me4liujahq-ue.a.run.app/
 * Credenciales de inicio de sesión para usuarios de prueba: usuario __, contraseña __
 
 ### Configuración de pruebas
