@@ -299,6 +299,9 @@ Escenario 2:
 
 ![image](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/94814368/fd22384c-14e4-4cbe-ba7e-1d173b089fca)
 
+![image](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/94814368/169f9935-d450-4363-b096-24b04756e258)
+
+
 ### Escenario 1 análisis
 Las gráficas del escenario 1 muestran el desempeño de la aplicación al enfrentar 700 peticiones concurrentes para subir y editar videos. Se observa un resultado alentador, con una tasa alta de respuestas correctas a pesar del alto nivel de carga. Esto sugiere que la aplicación es capaz de manejar una carga significativa sin comprometer su capacidad para procesar y completar las solicitudes exitosamente, el nivel de peticiones que fallaron no fue muy considerable.
 
