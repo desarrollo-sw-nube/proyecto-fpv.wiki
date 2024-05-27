@@ -45,7 +45,23 @@ Entregables:
 ---
 ## Entrega 5
 
-Teniendo en cuenta que durante la entrega 3 del proyecto se trabajo sobre la escalabilidad en la capa web de la aplicacion, para la entrega en desarrollo se buscara comprender las consideraciones técnicas esenciales para escalar en esta ocasión la capa del worker, implementando politicas de autoscaling que permitiran a los servidores web y ademas worker de la aplicacion, escalar automatizamente, además de la utilizacion de servicios de monitoreo, asegurando asi el rendimiento óptimo y una disponibilidad continua.Comprender las consideraciones técnicas esenciales para escalar el backend de una aplicación sobre la infraestructura de un proveedor de servicios de infraestructura como servicio (IaaS) público . Finalmente, se llevaran  a cabo pruebas de estrés exhaustivas en los servidores web  y worker para evaluar y optimizar el rendimiento de la aplicación en condiciones de carga máxima.
+En esta entrega, migramos nuestra aplicación web a la plataforma como servicio (PaaS) de Google Cloud Run. El objetivo principal fue entender y aplicar las consideraciones técnicas necesarias para desplegar y escalar nuestra aplicación utilizando servicios gestionados por Google Cloud. A continuación, se detallan las actividades realizadas:
+
+Configuración y Despliegue de la Capa Web:
+
+Desplegamos la capa web de la aplicación en Google Cloud Run, aprovechando su capacidad para gestionar automáticamente la infraestructura subyacente y facilitar el escalado horizontal.
+Configuración y Despliegue de la Capa Worker:
+
+Configuramos y desplegamos los workers en Google Cloud Run para procesar las tareas en segundo plano, asegurando que puedan manejar múltiples solicitudes de procesamiento.
+Implementación de Google Cloud SQL:
+
+Migramos la base de datos a Google Cloud SQL, configurando la aplicación web y los workers para que interactúen con esta base de datos relacional, permitiendo un acceso eficiente y seguro a los datos.
+Utilización de Cloud Pub/Sub:
+
+Implementamos Google Cloud Pub/Sub como sistema de mensajería para coordinar la comunicación entre los servidores web y los workers, asegurando un paso de mensajes fiable y escalable.
+Configuración de Google Cloud Storage:
+
+Configuramos Cloud Storage para almacenar los videos originales y procesados, garantizando un almacenamiento seguro y escalable para los archivos multimedia de la aplicación.
 
 Entregables:
 * [Video sustentación]()
