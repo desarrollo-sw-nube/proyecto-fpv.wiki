@@ -70,4 +70,4 @@ En esta entrega, migramos nuestra aplicación web a la plataforma como servicio 
 Entregables:
 * [Video sustentación]()
 * [E5-Arquitectura de la aplicacion]()
-* [E5-Análisis de capacidad](Analisis de capacidad)
+* [E5-Análisis de capacidad](https://github.com/desarrollo-sw-nube/proyecto-fpv/wiki/E5-%E2%80%90Analidis-de-capacidad)
