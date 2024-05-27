@@ -296,10 +296,13 @@ Escenario 1:
 Escenario 2:
 ![image](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/78159223/fd706a50-37b1-4c0c-8cf1-0308d9cf6555)
 
-### Escenario 1 análisis
-Las gráficas del escenario 1 muestran el desempeño de la aplicación al enfrentar 500 peticiones concurrentes para subir y editar videos. Se observa un resultado alentador, con una tasa alta de respuestas correctas a pesar del alto nivel de carga. Esto sugiere que la aplicación es capaz de manejar una carga significativa sin comprometer su capacidad para procesar y completar las solicitudes exitosamente.
 
-El éxito en la mayoría de las 500 peticiones concurrentes indica una respuesta eficiente del sistema incluso bajo condiciones de estrés. Este análisis refleja una robustez básica en la capacidad de la aplicación para manejar múltiples solicitudes simultáneas de subida y edición de videos.
+![image](https://github.com/desarrollo-sw-nube/proyecto-fpv/assets/94814368/fd22384c-14e4-4cbe-ba7e-1d173b089fca)
+
+### Escenario 1 análisis
+Las gráficas del escenario 1 muestran el desempeño de la aplicación al enfrentar 700 peticiones concurrentes para subir y editar videos. Se observa un resultado alentador, con una tasa alta de respuestas correctas a pesar del alto nivel de carga. Esto sugiere que la aplicación es capaz de manejar una carga significativa sin comprometer su capacidad para procesar y completar las solicitudes exitosamente, el nivel de peticiones que fallaron no fue muy considerable.
+
+El éxito en la mayoría de las 700 peticiones concurrentes indica una respuesta eficiente del sistema incluso bajo condiciones de estrés. Este análisis refleja una robustez básica en la capacidad de la aplicación para manejar múltiples solicitudes simultáneas de subida y edición de videos.
 
 ### Escenario 2 análisis
 Las gráficas del escenario 2 revela que el tiempo promedio de respuesta para las solicitudes de subida y edición de videos es aproximadamente de 7000 milisegundos cómo se observa en la variable de average. Este valor sugiere un tiempo de respuesta dentro de lo esperado.
