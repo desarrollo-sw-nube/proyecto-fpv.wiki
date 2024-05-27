@@ -40,3 +40,14 @@ Entregables:
 * [Video sustentación](https://youtu.be/ulcfKxMMgxc)
 * [E4-Arquitectura de la aplicacion](https://github.com/desarrollo-sw-nube/proyecto-fpv/wiki/E4%E2%80%90Arquitectura-de-la-aplicaci%C3%B3n)
 * [E3-Análisis de capacidad](https://github.com/desarrollo-sw-nube/proyecto-fpv/wiki/E4%E2%80%90An%C3%A1lisis-de-Capacidad)
+
+## Entrega 5
+
+## Entrega 4
+
+Teniendo en cuenta que durante la entrega 3 del proyecto se trabajo sobre la escalabilidad en la capa web de la aplicacion, para la entrega en desarrollo se buscara comprender las consideraciones técnicas esenciales para escalar en esta ocasión la capa del worker, implementando politicas de autoscaling que permitiran a los servidores web y ademas worker de la aplicacion, escalar automatizamente, además de la utilizacion de servicios de monitoreo, asegurando asi el rendimiento óptimo y una disponibilidad continua.Comprender las consideraciones técnicas esenciales para escalar el backend de una aplicación sobre la infraestructura de un proveedor de servicios de infraestructura como servicio (IaaS) público . Finalmente, se llevaran  a cabo pruebas de estrés exhaustivas en los servidores web  y worker para evaluar y optimizar el rendimiento de la aplicación en condiciones de carga máxima.
+
+Entregables:
+* [Video sustentación]()
+* [E5-Arquitectura de la aplicacion]()
+* [E5-Análisis de capacidad]()
