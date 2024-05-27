@@ -32,3 +32,15 @@ Configuración de alertas y paneles de control para una monitorización proactiv
 Autoscaling:
 Google Cloud Run maneja el autoscaling de manera automática para ajustarse a la carga de trabajo.
 Se define una estrategia para que los workers escalen automáticamente según la demanda de procesamiento de videos, asegurando que la aplicación pueda manejar un mayor volumen de trabajo sin degradación del rendimiento.
+
+---
+## Limitaciones del Desarrollo Actual
+
+A pesar de los beneficios de nuestra nueva arquitectura, reconocemos algunas limitaciones del desarrollo actual:
+
+* Costo: El despliegue en Google Cloud Run puede generar costos significativos, especialmente a medida que aumenta la escala de la aplicación y el uso de recursos gestionados.
+* Complejidad de Configuración: La configuración y gestión de una infraestructura basada en múltiples servicios en la nube puede ser más compleja que un entorno local.
+* Procesamiento de Videos: Aunque hemos mejorado la capacidad de procesamiento de videos, aún enfrentamos desafíos para llegar a la cantidad de usuarios concurrentes deseada en situaciones de carga extrema.
+
+
+De esta forma, podemos concluir que nuestra arquitectura ha mejorado significativamente en términos de usabilidad, escalabilidad y eficiencia. Sin embargo, debemos seguir evaluando y ajustando nuestra infraestructura para garantizar que pueda satisfacer las demandas de un creciente número de usuarios finales.
